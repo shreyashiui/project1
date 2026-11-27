@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Idea Sprint Project</title>
+  <style>
+    body { font-family: Arial; text-align: center; padding: 60px; background: #f4f6fb; }
+    h1 { color: #1a73e8; }
+    button { padding: 12px 24px; font-size: 16px; border: none; border-radius: 8px;
+             background: #1a73e8; color: white; cursor: pointer; }
+    #idea { margin-top: 30px; font-size: 22px; }
+  </style>
+</head>
+<body>
+  <h1>Hi, I'm Shreyashi 👋</h1>
+  <p>Beginner developer, excited to join Idea Sprint!</p>
+  <button onclick="newIdea()">Give me a project idea</button>
+  <p id="idea"></p>
+
+  <script>
+    const ideas = [
+      "A campus event finder",
+      "A study-group matcher",
+      "A canteen queue tracker",
+      "A lost-and-found app for college"
+    ];
+    function newIdea() {
+      const pick = ideas[Math.floor(Math.random() * ideas.length)];
+      document.getElementById("idea").innerText = pick;
+    }
+  </script>
+</body>
+</html>
